@@ -1,0 +1,225 @@
+{
+  "protocol": "Leave-One-Bearing-Out (8 folds)",
+  "dataset": {
+    "n_bearings": 8,
+    "frames_per_bearing": 200,
+    "n_samples": 1600,
+    "n_features": 17,
+    "rated_life_hours": 100.0,
+    "note": "Reproducible simulated vibration, not field measurement"
+  },
+  "models": {
+    "ridge": {
+      "label": "Ridge (baseline)",
+      "mae": 13.814,
+      "rmse": 17.144,
+      "r2": 0.6508
+    },
+    "random_forest": {
+      "label": "Random Forest",
+      "mae": 12.216,
+      "rmse": 16.413,
+      "r2": 0.68
+    },
+    "random_forest_normalized": {
+      "label": "RF + health-baseline norm",
+      "mae": 11.236,
+      "rmse": 15.054,
+      "r2": 0.7308
+    }
+  },
+  "per_bearing": {
+    "ridge": [
+      {
+        "bearing": 0,
+        "mae": 14.0,
+        "rmse": 17.103,
+        "r2": 0.6525
+      },
+      {
+        "bearing": 1,
+        "mae": 14.444,
+        "rmse": 17.898,
+        "r2": 0.6194
+      },
+      {
+        "bearing": 2,
+        "mae": 13.553,
+        "rmse": 16.647,
+        "r2": 0.6707
+      },
+      {
+        "bearing": 3,
+        "mae": 13.116,
+        "rmse": 16.115,
+        "r2": 0.6915
+      },
+      {
+        "bearing": 4,
+        "mae": 14.447,
+        "rmse": 17.779,
+        "r2": 0.6245
+      },
+      {
+        "bearing": 5,
+        "mae": 13.798,
+        "rmse": 17.338,
+        "r2": 0.6428
+      },
+      {
+        "bearing": 6,
+        "mae": 12.306,
+        "rmse": 15.735,
+        "r2": 0.7058
+      },
+      {
+        "bearing": 7,
+        "mae": 14.851,
+        "rmse": 18.37,
+        "r2": 0.5991
+      }
+    ],
+    "random_forest": [
+      {
+        "bearing": 0,
+        "mae": 13.286,
+        "rmse": 17.579,
+        "r2": 0.6329
+      },
+      {
+        "bearing": 1,
+        "mae": 11.591,
+        "rmse": 16.268,
+        "r2": 0.6856
+      },
+      {
+        "bearing": 2,
+        "mae": 12.875,
+        "rmse": 17.246,
+        "r2": 0.6466
+      },
+      {
+        "bearing": 3,
+        "mae": 11.859,
+        "rmse": 15.91,
+        "r2": 0.6993
+      },
+      {
+        "bearing": 4,
+        "mae": 12.84,
+        "rmse": 17.015,
+        "r2": 0.656
+      },
+      {
+        "bearing": 5,
+        "mae": 11.779,
+        "rmse": 16.116,
+        "r2": 0.6914
+      },
+      {
+        "bearing": 6,
+        "mae": 10.91,
+        "rmse": 14.386,
+        "r2": 0.7541
+      },
+      {
+        "bearing": 7,
+        "mae": 12.585,
+        "rmse": 16.572,
+        "r2": 0.6737
+      }
+    ],
+    "random_forest_normalized": [
+      {
+        "bearing": 0,
+        "mae": 9.996,
+        "rmse": 14.026,
+        "r2": 0.7663
+      },
+      {
+        "bearing": 1,
+        "mae": 11.93,
+        "rmse": 15.989,
+        "r2": 0.6963
+      },
+      {
+        "bearing": 2,
+        "mae": 10.251,
+        "rmse": 13.914,
+        "r2": 0.77
+      },
+      {
+        "bearing": 3,
+        "mae": 10.909,
+        "rmse": 13.737,
+        "r2": 0.7758
+      },
+      {
+        "bearing": 4,
+        "mae": 12.648,
+        "rmse": 16.799,
+        "r2": 0.6647
+      },
+      {
+        "bearing": 5,
+        "mae": 11.575,
+        "rmse": 15.47,
+        "r2": 0.7157
+      },
+      {
+        "bearing": 6,
+        "mae": 10.271,
+        "rmse": 13.576,
+        "r2": 0.781
+      },
+      {
+        "bearing": 7,
+        "mae": 12.31,
+        "rmse": 16.505,
+        "r2": 0.6764
+      }
+    ]
+  },
+  "feature_importance_top10": [
+    {
+      "feature": "rms",
+      "importance": 0.3816
+    },
+    {
+      "feature": "std",
+      "importance": 0.3467
+    },
+    {
+      "feature": "env_bpfo_1x",
+      "importance": 0.0518
+    },
+    {
+      "feature": "spectral_std",
+      "importance": 0.0406
+    },
+    {
+      "feature": "env_bpfo_2x",
+      "importance": 0.0211
+    },
+    {
+      "feature": "peak",
+      "importance": 0.0182
+    },
+    {
+      "feature": "kurtosis",
+      "importance": 0.0174
+    },
+    {
+      "feature": "band_high",
+      "importance": 0.0169
+    },
+    {
+      "feature": "skewness",
+      "importance": 0.0163
+    },
+    {
+      "feature": "env_bpfo_3x",
+      "importance": 0.016
+    }
+  ]
+}
